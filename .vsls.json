@@ -1,0 +1,8 @@
+{
+  "excludeFiles": [
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/dist/**",
+    "**/.cache/**"
+  ]
+}

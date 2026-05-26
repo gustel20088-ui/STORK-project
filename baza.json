@@ -1,0 +1,312 @@
+{
+  "competition": {
+    "id": "1",
+    "name": "MP",
+    "location": "PIEKARY",
+    "date": "2026-05-25",
+    "startTime": "10:00",
+    "category": "ALL",
+    "groups": "F1",
+    "breakDurationMinutes": 15,
+    "sinclairTable": "SENIOR_2025",
+    "refereeCenter": "",
+    "refereeLeft": "",
+    "refereeRight": "",
+    "secretaryName": "",
+    "timerStandardSeconds": 60,
+    "timerConsecutiveSeconds": 120,
+    "isWeighInLocked": false,
+    "phase": "setup",
+    "groupName": "F1",
+    "currentAttempt": "cj",
+    "currentAttemptNumber": 3,
+    "isTechnicalBreak": false,
+    "groupStartTime": null,
+    "currentAthleteId": null,
+    "nextAthleteId": null,
+    "lastAthleteId": "2"
+  },
+  "session": {
+    "id": "1",
+    "judgeLight1": null,
+    "judgeLight2": null,
+    "judgeLight3": null,
+    "timerRunning": false,
+    "timerSeconds": 60,
+    "timerEndsAt": null,
+    "decision": null,
+    "juryOverride": null,
+    "status": "PAUSED",
+    "firstVoteAt": null,
+    "verdictAt": null,
+    "isAutoIncremented": false
+  },
+  "athletes": [
+    {
+      "name": "jaKUNB",
+      "club": "awd",
+      "yearOfBirth": 2006,
+      "gender": "M",
+      "ageGroup": "SENIOR",
+      "category": "M61",
+      "snatch1": 121,
+      "cj1": 1500,
+      "entryTotal": 0,
+      "licenseNumber": "",
+      "medicalExamValid": true,
+      "clubFeePaid": true,
+      "insuranceValid": true,
+      "isVerified": true,
+      "coach": "",
+      "additionalInfo": "",
+      "officialRecords": "",
+      "lotNumber": 1,
+      "startNumber": "",
+      "id": "1",
+      "group": "F1",
+      "bodyweight": 61,
+      "snatchStatus1": "GOOD",
+      "metadata": {
+        "snatch1-changes": 3,
+        "snatch3-changes": 1,
+        "cj1-changes": 1,
+        "cj2-changes": 2
+      },
+      "snatchStatus3": "GOOD",
+      "snatchResult": 127,
+      "cjResult": 1513,
+      "total": 1640,
+      "snatch2": 122,
+      "snatchStatus2": "GOOD",
+      "snatch3": 127,
+      "cjStatus1": "GOOD",
+      "cj2": 1513,
+      "cjStatus2": "GOOD",
+      "cj3": 1514,
+      "cjStatus3": "PASS"
+    },
+    {
+      "name": "wda",
+      "club": "daw",
+      "yearOfBirth": 2006,
+      "gender": "M",
+      "ageGroup": "SENIOR",
+      "category": "M61",
+      "snatch1": 122,
+      "cj1": 1410,
+      "entryTotal": 0,
+      "licenseNumber": "",
+      "medicalExamValid": true,
+      "clubFeePaid": true,
+      "insuranceValid": true,
+      "isVerified": true,
+      "coach": "",
+      "additionalInfo": "",
+      "officialRecords": "",
+      "lotNumber": 2,
+      "startNumber": "",
+      "id": "2",
+      "group": "F1",
+      "bodyweight": 61,
+      "snatchStatus1": "GOOD",
+      "metadata": {
+        "snatch1-changes": 1,
+        "snatch2-changes": 2,
+        "cj1-changes": 1,
+        "cj2-changes": 1
+      },
+      "snatch2": 125,
+      "snatchStatus2": "GOOD",
+      "snatchResult": 126,
+      "cjResult": 1511,
+      "total": 1637,
+      "snatch3": 126,
+      "snatchStatus3": "GOOD",
+      "cjStatus1": "GOOD",
+      "cj2": 1511,
+      "cjStatus2": "GOOD",
+      "cj3": 1512,
+      "cjStatus3": "PASS"
+    }
+  ],
+  "groups": [
+    {
+      "id": "F1",
+      "name": "GRUPA F1"
+    }
+  ],
+  "logs": [
+    {
+      "id": "839b641b-3ab1-453b-a800-40cdd81718b4",
+      "timestamp": "2026-05-26T07:10:51.052Z",
+      "athleteId": "2",
+      "actionType": "WEIGHT_CHANGED",
+      "payload": {
+        "field": "cj2",
+        "oldWeight": 1411,
+        "newWeight": 1511,
+        "correctionMode": false
+      }
+    },
+    {
+      "id": "0248da25-282d-4c13-8870-88323a547454",
+      "timestamp": "2026-05-26T07:11:17.722Z",
+      "athleteId": "2",
+      "actionType": "VOTE_SUBMITTED",
+      "payload": {
+        "judge": 1,
+        "vote": "white"
+      }
+    },
+    {
+      "id": "f6f26981-dd78-4fd4-a2d5-b496736554d2",
+      "timestamp": "2026-05-26T07:11:18.596Z",
+      "athleteId": "2",
+      "actionType": "VOTE_SUBMITTED",
+      "payload": {
+        "judge": 2,
+        "vote": "white"
+      }
+    },
+    {
+      "id": "5afe0208-082b-40bd-ae72-5f1c7f4345c1",
+      "timestamp": "2026-05-26T07:11:18.818Z",
+      "athleteId": "2",
+      "actionType": "VERDICT_REACHED",
+      "payload": {
+        "decision": "GOOD",
+        "lights": [
+          "white",
+          "white",
+          null
+        ],
+        "currentAttempt": "cj",
+        "currentAttemptNumber": 2
+      }
+    },
+    {
+      "id": "28368f65-bc5d-4e5f-bfc5-442ae2059d92",
+      "timestamp": "2026-05-26T07:11:18.924Z",
+      "athleteId": "2",
+      "actionType": "VERDICT_REACHED",
+      "payload": {
+        "decision": "GOOD",
+        "type": "cj",
+        "attemptNumber": 2,
+        "athletePatch": {
+          "cjStatus2": "GOOD",
+          "cj3": 1512,
+          "cjStatus3": "WAIT",
+          "snatchResult": 126,
+          "cjResult": 1511,
+          "total": 1637
+        }
+      }
+    },
+    {
+      "id": "a5cd9867-66fb-4bfc-8d92-d41a7ff8a0b4",
+      "timestamp": "2026-05-26T07:11:33.467Z",
+      "athleteId": "1",
+      "actionType": "WEIGHT_CHANGED",
+      "payload": {
+        "field": "cj2",
+        "oldWeight": 1501,
+        "newWeight": 1512,
+        "correctionMode": false
+      }
+    },
+    {
+      "id": "b93b3a8f-e681-46dd-b0eb-ce58f71b7482",
+      "timestamp": "2026-05-26T07:11:37.723Z",
+      "athleteId": "1",
+      "actionType": "WEIGHT_CHANGED",
+      "payload": {
+        "field": "cj2",
+        "oldWeight": 1512,
+        "newWeight": 1513,
+        "correctionMode": false
+      }
+    },
+    {
+      "id": "1728577d-6fb3-41e0-94e3-02f9b71061a6",
+      "timestamp": "2026-05-26T07:11:39.664Z",
+      "athleteId": "1",
+      "actionType": "VOTE_SUBMITTED",
+      "payload": {
+        "judge": 1,
+        "vote": "white"
+      }
+    },
+    {
+      "id": "48fedd18-6429-47df-be9a-1ba003aec5be",
+      "timestamp": "2026-05-26T07:11:40.315Z",
+      "athleteId": "1",
+      "actionType": "VOTE_SUBMITTED",
+      "payload": {
+        "judge": 2,
+        "vote": "white"
+      }
+    },
+    {
+      "id": "59697eb4-31a6-4fc3-9b0a-7668d38ffcc3",
+      "timestamp": "2026-05-26T07:11:40.526Z",
+      "athleteId": "1",
+      "actionType": "VERDICT_REACHED",
+      "payload": {
+        "decision": "GOOD",
+        "lights": [
+          "white",
+          "white",
+          null
+        ],
+        "currentAttempt": "cj",
+        "currentAttemptNumber": 2
+      }
+    },
+    {
+      "id": "d2765e23-0533-49cd-a517-a5c1d60a0ef3",
+      "timestamp": "2026-05-26T07:11:40.647Z",
+      "athleteId": "1",
+      "actionType": "VERDICT_REACHED",
+      "payload": {
+        "decision": "GOOD",
+        "type": "cj",
+        "attemptNumber": 2,
+        "athletePatch": {
+          "cjStatus2": "GOOD",
+          "cj3": 1514,
+          "cjStatus3": "WAIT",
+          "snatchResult": 127,
+          "cjResult": 1513,
+          "total": 1640
+        }
+      }
+    },
+    {
+      "id": "fdc20284-63e6-4339-9309-b4d51d662a5f",
+      "timestamp": "2026-05-26T07:29:23.628Z",
+      "athleteId": "2",
+      "actionType": "PASS_ATTEMPT",
+      "payload": {
+        "type": "cj",
+        "attemptNumber": 3,
+        "athletePatch": {
+          "cjStatus3": "PASS"
+        }
+      }
+    },
+    {
+      "id": "cc915b26-9035-4a07-b450-10061e8eb9d5",
+      "timestamp": "2026-05-26T07:29:26.572Z",
+      "athleteId": "1",
+      "actionType": "PASS_ATTEMPT",
+      "payload": {
+        "type": "cj",
+        "attemptNumber": 3,
+        "athletePatch": {
+          "cjStatus3": "PASS"
+        }
+      }
+    }
+  ]
+}
